@@ -9,9 +9,13 @@ This project develops an AI-based fault detection system for electrical power li
 The model detects:
 
 Line-to-Ground Fault
+
 Line-to-Line Fault
+
 Double Line-to-Ground Fault
+
 Three-Phase Fault
+
 Normal Condition
 
 It includes data preprocessing, ML model training, evaluation, and deployment on Raspberry Pi for real-time smart grid applications.
